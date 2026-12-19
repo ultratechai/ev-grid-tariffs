@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ultratechai.github.io/ev-grid-tariffs/sitemap.xml
