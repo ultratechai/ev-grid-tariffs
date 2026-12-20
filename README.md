@@ -1,5 +1,7 @@
 # EV charging grid tariffs: Finland and the Netherlands
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25445864.svg)](https://doi.org/10.5281/zenodo.25445864)
+
 Open data on what the electricity grid costs for an EV charging site, taken from the price lists of 16 Finnish and 6 Dutch network companies.
 
 **Compare online:** https://ultratechai.github.io/ev-grid-tariffs/
@@ -9,6 +11,8 @@ Open data on what the electricity grid costs for an EV charging site, taken from
 - Checked 19 December 2026. New price lists often start in January, so check the source before you rely on a number
 
 Yearly cost = base x 12 + power price x max(peak, minimum) x 12 + energy price x kWh
+
+Cite as: UltraTechAI OÜ (2026). Electricity grid tariffs for EV charging sites in Finland and the Netherlands (2026.12). https://doi.org/10.5281/zenodo.25445864
 
 Found an outdated tariff? Open an issue.
 
