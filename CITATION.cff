@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Electricity grid tariffs for EV charging sites in Finland and the Netherlands"
+type: dataset
+authors:
+  - name: "UltraTechAI OÜ"
+    website: "https://cporoi.com"
+doi: 10.5281/zenodo.25445864
+repository-code: "https://github.com/ultratechai/ev-grid-tariffs"
+url: "https://cporoi.com"
+date-released: 2026-12-20
+keywords: [EV charging, grid tariffs, Finland, Netherlands]
