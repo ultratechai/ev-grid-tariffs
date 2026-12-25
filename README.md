@@ -19,3 +19,5 @@ Found an outdated tariff? Open an issue.
 For payback, IRR and break-even price of a whole site, see the free [CPO ROI calculator](https://cporoi.com/calculator?utm_source=github&utm_medium=readme&utm_campaign=grid).
 
 Made by [UltraTechAI OÜ](https://ultratechai.net) (Tallinn, Estonia). Code: MIT. Data compilation: CC BY 4.0.
+
+Privacy: the comparison page loads a cookieless visit counter from ultratechai.net (`/t/s.js`: page path, referrer and UTM tags; no cookies, no local storage). The CSV and JSON files contain no tracking.
