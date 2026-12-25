@@ -20,4 +20,4 @@ For payback, IRR and break-even price of a whole site, see the free [CPO ROI cal
 
 Made by [UltraTechAI OÜ](https://ultratechai.net) (Tallinn, Estonia). Code: MIT. Data compilation: CC BY 4.0.
 
-Privacy: the comparison page loads a cookieless visit counter from ultratechai.net (`/t/s.js`: page path, referrer and UTM tags; no cookies, no local storage). The CSV and JSON files contain no tracking.
+Privacy: the comparison page loads a cookieless visit counter from ultratechai.net (`/t/s.js`: page path, referrer, UTM tags and whether the visit lasted over 10 seconds or scrolled past half the page; no cookies, no local storage). The CSV and JSON files contain no tracking.
